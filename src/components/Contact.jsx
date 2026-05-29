@@ -5,7 +5,7 @@ const links = [
   { icon: '✉', label: 'Email', value: 'azzamswafi2024@gmail.com', href: 'mailto:azzamswafi2024@gmail.com' },
   { icon: 'in', label: 'LinkedIn', value: 'Azzam Shalahuddin Wafi', href: 'https://www.linkedin.com/in/azzam-shalahuddin-wafi-ba2248329/' },
   { icon: '⌥', label: 'GitHub', value: 'NIGHTCORE0101', href: 'https://github.com/NIGHTCORE0101' },
-  { icon: '↓', label: 'Resume / CV', value: 'Download PDF', href: '/CV-Azzam-Shalahuddin-Wafi.pdf', download: true, highlight: true },
+  { icon: '↓', label: 'Resume / CV', value: 'Download PDF', href: '/CV-Azzam-Shalahuddin-Wafi.pdf', download: 'CV-Azzam-Shalahuddin-Wafi.pdf', highlight: true },
 ]
 
 export default function Contact() {

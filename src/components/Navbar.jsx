@@ -28,7 +28,7 @@ export default function Navbar() {
           </li>
         ))}
         <li>
-          <a href="/resume.pdf" className="btn-outline" download>Resume</a>
+          <a href="/CV-Azzam-Shalahuddin-Wafi.pdf" className="btn-outline" download="CV-Azzam-Shalahuddin-Wafi.pdf">Resume</a>
         </li>
       </ul>
 
